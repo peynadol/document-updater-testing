@@ -1,0 +1,21 @@
+originals - old versions of files
+updates - new versions of files
+droplist
+allowlist
+
+program is to fill the finals folder based on the following rules
+
+everything in updates goes into finals - every time
+
+for originals check list:
+    - if droplist - bin anything 'named' in it 
+    - if allowlist - only keep 'named' - bin the rest
+    - if an original 'survived' the list check, but updates
+    has a file with a matching name, updates version supersedes - original ignored
+
+
+File created in originals - name in allowlist - nothing in updates
+expect file to be in finals - actual: doesn't appear   
+
+Program seems to have 64 file limit - silently dropping files
+When >64 documents are in originals only 64 make it to finals
